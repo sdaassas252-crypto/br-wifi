@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-site-verification" content="kEFRtI00ZJLIFyofULMOmyUiW_RtKCXBMFyFnNXnpYA" />
+<title>شبكة B&R | حالة الاتصال</title>
+<meta name="claude:search" content="صفحة حالة اتصال لشبكة واي فاي بالعربية مناسبة للجوال. تعرض رقم الكرت والتحميل والرفع ومدة الاتصال والوقت المتبقي. تبدأ بشاشة افتتاحية فيها B&R داخل قلب بنفسجي. تشبه صفحات Hotspot الخاصة بالراوترات.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#F5F0FA; --card:#FFFFFF; --ink:#24112F; --muted:#6B5A78; --line:#E6DAF0;
+  --brand:#7C2FD0; --brand-soft:#EFE3FA; --ok:#12805C;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#170D1F;--card:#231430;--ink:#F3EAFB;--muted:#B7A3C8;--line:#36214A;--brand:#B57AF5;--brand-soft:#33204A;--ok:#4FD1A1}
+}
+:root[data-theme="dark"]{--bg:#170D1F;--card:#231430;--ink:#F3EAFB;--muted:#B7A3C8;--line:#36214A;--brand:#B57AF5;--brand-soft:#33204A;--ok:#4FD1A1}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;line-height:1.6}
+.num{direction:ltr;unicode-bidi:isolate;display:inline-block;font-variant-numeric:tabular-nums}
+
+/* Splash: the one memorable moment */
+#splash{position:fixed;inset:0;z-index:50;background:#1A0B28;display:grid;place-items:center;transition:opacity .45s ease,visibility .45s}
+#splash.gone{opacity:0;visibility:hidden}
+#splash svg{width:min(62vw,260px);height:auto;filter:drop-shadow(0 0 28px rgba(160,70,255,.55));animation:beat 1.1s ease-out both}
+#splash text{font-family:"IBM Plex Sans Arabic",Arial,sans-serif;font-weight:700;fill:#fff}
+@keyframes beat{0%{transform:scale(.3);opacity:0}35%{transform:scale(1.08);opacity:1}55%{transform:scale(.96)}75%{transform:scale(1.04)}100%{transform:scale(1)}}
+
+.wrap{max-width:480px;margin:0 auto;padding:20px 16px 32px}
+header{display:flex;align-items:center;gap:12px;padding:8px 4px 20px}
+header svg{width:44px;height:auto;flex:none}
+header h1{font-size:1.25rem;margin:0}
+header p{margin:0;color:var(--muted);font-size:.85rem}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.hello{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.hello small{color:var(--muted);display:block}
+.hello strong{font-size:1.6rem;letter-spacing:.04em}
+.pill{background:var(--brand-soft);color:var(--brand);font-size:.8rem;font-weight:700;border-radius:99px;padding:4px 12px;white-space:nowrap}
+
+.plan{margin-bottom:12px}
+.plan .row{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:8px}
+.bar{height:10px;border-radius:99px;background:var(--brand-soft);overflow:hidden}
+.bar i{display:block;height:100%;width:50%;background:var(--brand);border-radius:99px;transition:width 1s linear}
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.stat span{display:block;color:var(--muted);font-size:.85rem}
+.stat b{font-size:1.35rem;font-weight:700}
+.stat em{font-style:normal;font-size:.8rem;color:var(--muted);margin-inline-start:4px}
+
+.watch h2{font-size:1.05rem;margin:0 0 4px}
+.watch p{margin:0 0 14px;color:var(--muted);font-size:.9rem}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:14px;font:inherit;font-weight:700;font-size:1rem;cursor:pointer;text-align:center;text-decoration:none}
+.btn.main{background:var(--brand);color:#fff}
+:root:not([data-theme="light"]) .btn.main{color:#1A0B28}
+.linkbox{display:flex;align-items:center;gap:8px;margin-top:12px;border:1px solid var(--line);border-radius:14px;padding:8px}
+.linkbox code{flex:1;direction:ltr;text-align:left;font-size:.9rem;overflow:auto;white-space:nowrap}
+.linkbox button{border:1px solid var(--brand);background:transparent;color:var(--brand);border-radius:10px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.out{margin-top:16px;background:transparent;border:1px solid var(--line);color:var(--muted)}
+.btn:focus-visible,.linkbox button:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#splash svg{animation:none}.bar i{transition:none}}
+</style>
+</head>
+<body>
+
+<div id="splash" aria-hidden="true">
+  <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#C77DFF"/><stop offset="1" stop-color="#6A1FC2"/>
+      </linearGradient>
+    </defs>
+    <path d="M100 168C40 122 8 90 8 52 8 26 28 8 54 8c19 0 37 10 46 28C109 18 127 8 146 8c26 0 46 18 46 44 0 38-32 70-92 116z" fill="url(#hg)"/>
+    <text x="100" y="86" text-anchor="middle" dominant-baseline="middle" font-size="46" direction="ltr">B&amp;R</text>
+  </svg>
+</div>
+
+<main class="wrap">
+  <header>
+    <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M100 168C40 122 8 90 8 52 8 26 28 8 54 8c19 0 37 10 46 28C109 18 127 8 146 8c26 0 46 18 46 44 0 38-32 70-92 116z" fill="#7C2FD0"/>
+      <text x="100" y="86" text-anchor="middle" dominant-baseline="middle" font-size="46" font-weight="700" fill="#fff" direction="ltr" font-family="Arial,sans-serif">B&amp;R</text>
+    </svg>
+    <div>
+      <h1>شبكة B&amp;R</h1>
+      <p>أنت متصل بالإنترنت</p>
+    </div>
+  </header>
+
+  <!-- MikroTik: استبدل 10293847 بالمتغير $(username) -->
+  <section class="card hello">
+    <div>
+      <small>رقم الكرت</small>
+      <strong class="num" id="user">10293847</strong>
+    </div>
+    <span class="pill">أهلًا بعودتك</span>
+  </section>
+
+  <section class="card plan">
+    <div class="row"><span>الباقة المتبقية</span><b class="num" id="pct">95%</b></div>
+    <div class="bar"><i id="barfill"></i></div>
+  </section>
+
+  <section class="grid">
+    <!-- MikroTik: $(bytes-in-nice) -->
+    <div class="card stat"><span>تحميل الجلسة</span><b class="num" id="down">20.6</b><em>MiB</em></div>
+    <!-- MikroTik: $(bytes-out-nice) -->
+    <div class="card stat"><span>رفع الجلسة</span><b class="num" id="up">6.4</b><em>MiB</em></div>
+    <!-- MikroTik: $(uptime) -->
+    <div class="card stat"><span>مدة الاتصال</span><b class="num" id="elapsed">0:10:19</b></div>
+    <!-- MikroTik: $(session-time-left) -->
+    <div class="card stat"><span>الوقت المتبقي</span><b class="num" id="left">9:49:41</b></div>
+  </section>
+
+  <section class="card watch">
+    <h2>مشاهدة المباريات</h2>
+    <p>المشاهدة مجانية ولا تُحتسب من بيانات الكرت. انسخ الرابط ثم سجّل الخروج وافتحه.</p>
+    <a class="btn main" href="http://10.30.30.20/">شاهد الآن</a>
+    <div class="linkbox">
+      <code>http://10.30.30.20/</code>
+      <button type="button" id="copy">نسخ الرابط</button>
+    </div>
+  </section>
+
+  <!-- MikroTik: الرابط $(link-logout) -->
+  <a class="btn out" href="#" id="logout">تسجيل الخروج</a>
+</main>
+
+<script>
+(function(){
+  // Splash: show for about 1.4 seconds, then reveal the page
+  var s=document.getElementById('splash');
+  setTimeout(function(){s.classList.add('gone');},1400);
+  setTimeout(function(){s.style.display='none';},2000);
+
+  // Demo values: the router fills the real ones
+  var total=10*3600, elapsed=10*60+19, down=20.6, up=6.4;
+  function pad(n){return n<10?'0'+n:''+n}
+  function fmt(t){var h=Math.floor(t/3600),m=Math.floor(t%3600/60),x=t%60;return h+':'+pad(m)+':'+pad(x)}
+  function draw(){
+    var left=total-elapsed;
+    document.getElementById('elapsed').textContent=fmt(elapsed);
+    document.getElementById('left').textContent=fmt(left);
+    document.getElementById('down').textContent=down.toFixed(1);
+    document.getElementById('up').textContent=up.toFixed(1);
+    var p=Math.round(left/total*100);
+    document.getElementById('pct').textContent=p+'%';
+    document.getElementById('barfill').style.width=p+'%';
+  }
+  draw();
+  setInterval(function(){elapsed++;down+=Math.random()*0.06;up+=Math.random()*0.02;draw();},1000);
+
+  document.getElementById('copy').addEventListener('click',function(){
+    var b=this;
+    try{navigator.clipboard.writeText('http://10.30.30.20/');}catch(e){}
+    b.textContent='تم النسخ';
+    setTimeout(function(){b.textContent='نسخ الرابط';},1800);
+  });
+  document.getElementById('logout').addEventListener('click',function(e){e.preventDefault();});
+})();
+</script>
+</body>
+</html>
